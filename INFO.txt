@@ -1,0 +1,5 @@
+Credenciales VPS
+IP: 66.97.43.95
+Puerto: 5037
+Usuario: root
+Contraseña SSH: tpJGp-4%3.YZ/D
